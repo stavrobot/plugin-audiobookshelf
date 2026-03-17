@@ -1,0 +1,15 @@
+{
+  "name": "add_to_playlist",
+  "description": "Add a library item to an existing playlist.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "playlist_id": {
+      "type": "string",
+      "description": "The playlist ID."
+    },
+    "item_id": {
+      "type": "string",
+      "description": "The library item ID to add to the playlist."
+    }
+  }
+}

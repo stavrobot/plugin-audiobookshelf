@@ -1,0 +1,15 @@
+{
+  "name": "create_playlist",
+  "description": "Create a new playlist in an Audiobookshelf library.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "library_id": {
+      "type": "string",
+      "description": "The ID of the library to create the playlist in."
+    },
+    "name": {
+      "type": "string",
+      "description": "The name of the new playlist."
+    }
+  }
+}

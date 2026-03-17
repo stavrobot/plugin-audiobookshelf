@@ -1,0 +1,11 @@
+{
+  "name": "get_playlist",
+  "description": "Get the contents of a specific playlist, including all items with their titles and authors.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "playlist_id": {
+      "type": "string",
+      "description": "The playlist ID."
+    }
+  }
+}

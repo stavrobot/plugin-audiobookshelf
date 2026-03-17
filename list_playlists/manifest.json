@@ -1,0 +1,6 @@
+{
+  "name": "list_playlists",
+  "description": "List all playlists for the current user on the Audiobookshelf server.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}
