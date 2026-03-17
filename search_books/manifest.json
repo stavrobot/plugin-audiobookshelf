@@ -1,0 +1,19 @@
+{
+  "name": "search_books",
+  "description": "Search external metadata providers for book information. Useful for finding book details like description, cover, and publication year.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "title": {
+      "type": "string",
+      "description": "Book title to search for."
+    },
+    "author": {
+      "type": "string",
+      "description": "Author name to narrow the search. Leave empty to search by title only."
+    },
+    "provider": {
+      "type": "string",
+      "description": "Metadata provider to use (e.g. 'google', 'openlibrary'). Leave empty to use the server default (google)."
+    }
+  }
+}

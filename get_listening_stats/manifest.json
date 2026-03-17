@@ -1,0 +1,6 @@
+{
+  "name": "get_listening_stats",
+  "description": "Get the user's listening statistics, including total time, today's listening time, per-day-of-week breakdown, and top listened items.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}

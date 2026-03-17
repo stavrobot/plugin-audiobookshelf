@@ -1,0 +1,11 @@
+{
+  "name": "get_listening_sessions",
+  "description": "Get recent listening sessions for the current user.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "limit": {
+      "type": "integer",
+      "description": "Maximum number of sessions to return. Defaults to 10."
+    }
+  }
+}

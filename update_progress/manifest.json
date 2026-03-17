@@ -1,0 +1,23 @@
+{
+  "name": "update_progress",
+  "description": "Update media progress for a library item or podcast episode. Can mark an item as finished or set the current playback position.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "item_id": {
+      "type": "string",
+      "description": "The library item ID."
+    },
+    "episode_id": {
+      "type": "string",
+      "description": "The podcast episode ID. Omit for non-podcast items."
+    },
+    "is_finished": {
+      "type": "boolean",
+      "description": "Mark the item as finished."
+    },
+    "current_time": {
+      "type": "number",
+      "description": "Set the current playback position in seconds."
+    }
+  }
+}

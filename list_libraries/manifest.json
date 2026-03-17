@@ -1,0 +1,6 @@
+{
+  "name": "list_libraries",
+  "description": "List all libraries on the Audiobookshelf server. Returns each library's ID, name, media type, and display order.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}

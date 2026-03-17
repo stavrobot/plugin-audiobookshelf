@@ -1,0 +1,14 @@
+{
+  "name": "audiobookshelf",
+  "description": "Interact with your Audiobookshelf server: search your library, check listening progress, view stats, and manage audiobooks/podcasts.",
+  "config": {
+    "server_url": {
+      "description": "Audiobookshelf server base URL (e.g. https://abs.example.com)",
+      "required": true
+    },
+    "api_token": {
+      "description": "API token for authentication (find it in your ABS user settings)",
+      "required": true
+    }
+  }
+}

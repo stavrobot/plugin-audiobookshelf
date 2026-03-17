@@ -1,0 +1,15 @@
+{
+  "name": "list_library_items",
+  "description": "List items in a specific Audiobookshelf library, sorted by title. Returns each item's ID, type, title, author, duration, and track/episode count.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "library_id": {
+      "type": "string",
+      "description": "The ID of the library to list items from."
+    },
+    "limit": {
+      "type": "integer",
+      "description": "Maximum number of items to return. Defaults to 25."
+    }
+  }
+}

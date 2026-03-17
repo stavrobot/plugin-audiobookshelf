@@ -1,0 +1,11 @@
+{
+  "name": "get_item",
+  "description": "Get detailed information for a specific Audiobookshelf library item, including metadata and the user's listening progress.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "item_id": {
+      "type": "string",
+      "description": "The ID of the library item to retrieve."
+    }
+  }
+}

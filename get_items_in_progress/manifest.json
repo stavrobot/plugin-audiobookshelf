@@ -1,0 +1,6 @@
+{
+  "name": "get_items_in_progress",
+  "description": "Get the library items the user is currently listening to, with their listening progress.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}

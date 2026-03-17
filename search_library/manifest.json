@@ -1,0 +1,15 @@
+{
+  "name": "search_library",
+  "description": "Search a specific Audiobookshelf library by free text. Returns matching books/podcasts, authors, and series.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "query": {
+      "type": "string",
+      "description": "The search query."
+    },
+    "library_id": {
+      "type": "string",
+      "description": "The ID of the library to search in."
+    }
+  }
+}
