@@ -1,6 +1,7 @@
 {
   "name": "audiobookshelf",
   "description": "Search and manage your Audiobookshelf audiobook and podcast library.",
+  "summary": "Browse and manage your Audiobookshelf library",
   "config": {
     "server_url": {
       "description": "Audiobookshelf server base URL (e.g. https://abs.example.com)",
