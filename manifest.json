@@ -5,7 +5,8 @@
   "config": {
     "server_url": {
       "description": "Audiobookshelf server base URL (e.g. https://abs.example.com)",
-      "required": true
+      "required": true,
+      "secret": false
     },
     "api_token": {
       "description": "API token for authentication (find it in your ABS user settings)",
