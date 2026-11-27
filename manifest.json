@@ -6,7 +6,7 @@
     "server_url": {
       "description": "Audiobookshelf server base URL (e.g. https://abs.example.com)",
       "required": true,
-      "secret": false
+      "type": "text"
     },
     "api_token": {
       "description": "API token for authentication (find it in your ABS user settings)",
